@@ -1,0 +1,13 @@
+{
+    "name" : "proctor-system",
+    "version" : "1.0.0",
+    "description" : "A Proctoring system with camera access and task restrictions.",
+    "main" : "server/server.js",
+    "scripts": {
+        "start" : "node server/server.js"
+    },
+    "dependencies": {},
+    "devDependencies": {},
+    "author": "Krishna",
+    "license" : "MIT"
+}

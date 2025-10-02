@@ -1,0 +1,19 @@
+CC = gcc
+CFLAGS = -Wall
+TARGET = proctor.exe
+
+
+SRCS = proctor.c camera_utils.c task_utils.c logger.c
+
+
+OBJS = $(SRCS:.c=.o)
+
+
+INCLUDES = -I.
+
+$(TARGET): $(OBJS)
+	$(CC) $(CFLAGS) $(INCLUDES) -o $(TARGET) $(OBJS)
+
+
+clean:
+	rm -f $(OBJS) $(TARGET)
